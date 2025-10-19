@@ -1,0 +1,21 @@
+<html>
+    <head>
+        <script>
+            function validateForm(){
+                var x= document.forms["MyForms"]["age"].value;
+                if(x<"18"){
+                    alert("Your age must be above 18.");
+                    return false;
+                }
+                else document.write("Age is above the limit.")
+            }
+        </script>
+    </head>
+    <body>
+        <form name="MyForms" onsubmit="validateForm()">
+            AGE:<input name="age" type="text">
+            <input type="submit" value="Submit">
+            <p id="message"></p>
+        </form>
+    </body>
+</html>
